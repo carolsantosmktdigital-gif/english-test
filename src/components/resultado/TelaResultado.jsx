@@ -368,7 +368,7 @@ function TelaResultado({
                   size={25}
                 />
 
-                Revisar agora
+                Clique aqui para revisar as questões incorretas agora.
 
               </button>
 

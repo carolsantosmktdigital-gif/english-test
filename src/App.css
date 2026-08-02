@@ -1157,25 +1157,30 @@ h1,h2,h3,p {
 }
 
 .resultado-botao-revisar {
-  width:100%;
-  min-height:40px;
-  padding:0 15px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  border:1px solid #b9d3f2;
-  border-radius:8px;
-  background:#edf5ff;
-  color:#024eaa;
-  font-size:13px;
-  font-weight:500;
-  transition:background 0.15s ease,border-color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 0;
+
+  background: transparent;
+  border: none;
+
+  color: #1473e6;
+  font-size: 20px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: color .2s ease,
+              transform .2s ease;
 }
 
 .resultado-botao-revisar:hover {
-  border-color:#7eafe9;
-  background:#e3f0ff;
+  color: #0f63d3;
+  text-decoration: underline;
+  transform: translateY(-1px);
 }
 
 .resultado-status-banco {
