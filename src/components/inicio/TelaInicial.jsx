@@ -66,7 +66,7 @@ function TelaInicial({
           />
 
           <p className="instrucao-inicial">
-            Esta avaliação foi desenvolvida para identificar seu nível atual de conhecimento em inglês. Responda às questões com atenção e tranquilidade para que o resultado represente seu verdadeiro desempenho.
+            Esta avaliação foi desenvolvida para identificar seu nível atual de conhecimento em inglês.
           </p>
         </header>
 

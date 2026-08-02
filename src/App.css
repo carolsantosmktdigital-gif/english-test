@@ -3068,52 +3068,26 @@ button,input {
 
 }
 
-/* ===========================
-   RODAPÉ
-=========================== */
+/*==================================================
+                RODAPÉ
+==================================================*/
 
 .rodape-english-test{
-    margin-top:30px;
+    margin-top:22px;
+    padding-top:15px;
 
-    padding-top:18px;
-
-    border-top:1px solid #dbe6f5;
+    border-top:1px solid #dbe5f4;
 
     text-align:center;
-
-    display:flex;
-    flex-direction:column;
-    gap:4px;
-}
-
-.rodape-english-test h3{
-    margin:0;
-
-    color:#173966;
-
-    font-size:18px;
-
-    font-weight:800;
-
-    letter-spacing:1px;
-}
-
-.rodape-english-test p{
-    margin:0;
-
-    color:#5d6f88;
-
-    font-size:14px;
 }
 
 .rodape-english-test span{
-    color:#8b99af;
-
-    font-size:13px;
+    font-size:12px;
+    color:#8b98ad;
+    line-height:1.5;
 }
 
-.rodape-english-test small{
-    color:#9ca8bb;
-
-    font-size:12px;
+.rodape-english-test strong{
+    color:#173966;
+    font-weight:700;
 }
