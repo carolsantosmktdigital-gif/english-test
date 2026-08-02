@@ -2,8 +2,7 @@ function Rodape() {
   return (
     <footer className="rodape-english-test">
       <span>
-        <strong>English Test</strong>
-        {" • "}
+       
         Sistema de Avaliação Diagnóstica de Inglês
         {" • "}
         Versão 1.0
