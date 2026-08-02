@@ -113,6 +113,7 @@ function TelaInicial({
 
         <section className="cards-resumo-inicial">
           <article className="resumo-inicial-card">
+            
             <div
               className="icone-resumo"
               aria-hidden="true"
@@ -126,6 +127,8 @@ function TelaInicial({
             <div className="conteudo-resumo">
              
               <span>Questões</span>
+
+              <strong>25 questões</strong>
 
               <small>
                 Múltipla escolha
@@ -169,34 +172,16 @@ function TelaInicial({
             </div>
 
             <div className="conteudo-resumo">
+               <span>Nível</span>
               <strong>
                 Iniciante
               </strong>
-
-              <span>Nível</span>
-
               <small>
-                Nível de dificuldade
+                Nível de proficiência
               </small>
             </div>
           </article>
         </section>
-
-        <button
-          type="button"
-          className="botao-iniciar botao-iniciar-profissional"
-          onClick={onIniciar}
-        >
-          <span
-            className="icone-iniciar"
-            aria-hidden="true"
-          >
-            ▶
-          </span>
-
-          Iniciar avaliação
-        </button>
-
                 <section className="aviso-aprendizado">
           <div
             className="icone-aviso"
@@ -232,12 +217,31 @@ function TelaInicial({
               size={62}
             />
           </div>
+          
         </section>
+
+        <button
+          type="button"
+          className="botao-iniciar botao-iniciar-profissional"
+          onClick={onIniciar}
+        >
+          <span
+            className="icone-iniciar"
+            aria-hidden="true"
+          >
+            ▶
+          </span>
+
+          Iniciar avaliação
+        </button>
+
 
         <Rodape />
 
       </div>
     </main>
+
+    
   );
 }
 

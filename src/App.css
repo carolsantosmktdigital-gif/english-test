@@ -72,13 +72,13 @@ h1,h2,h3,p {
 
 .tela-inicial-profissional {
   width:min(100%,1450px);
-  min-height:calc(100vh - 36px);
-  padding:26px clamp(30px,5vw,78px);
+  height:calc(100vh - 36px);
+  padding:18px clamp(28px,4vw,60px);
   display:flex;
   flex-direction:column;
   align-items:center;
   justify-content:center;
-  gap:18px;
+  gap:12px;
   overflow:hidden;
   border:1px solid #d8e2ee;
   border-radius:16px;
@@ -170,7 +170,7 @@ h1,h2,h3,p {
   margin:12px 0 0;
   color:#294d78;
   font-size:21px;
-  font-weight:800;
+  font-weight:600;
   line-height:1.2;
 }
 
@@ -190,8 +190,8 @@ h1,h2,h3,p {
 
 .identificacao-aluno-card {
   width:min(100%,1050px);
-  min-height:92px;
-  padding:14px 20px;
+  min-height:78px;
+  padding:12px 20px;
   display:grid;
   grid-template-columns:minmax(210px,0.42fr) 1px minmax(300px,1fr);
   align-items:center;
@@ -209,12 +209,12 @@ h1,h2,h3,p {
 }
 
 .icone-identificacao {
-  flex:0 0 44px;
-  width:44px;
-  height:44px;
+  flex:0 0 52px;
+  width:52px;
+  height:52px;
   display:grid;
   place-items:center;
-  border-radius:11px;
+  border-radius:12px;
   background:#edf5ff;
   color:#1473e6;
 }
@@ -227,12 +227,15 @@ h1,h2,h3,p {
 
 .texto-identificacao-aluno strong {
   color:#183a65;
-  font-size:15px;
+  font-size:20px;
+  font-weight:600;
+  line-height:1.2;
 }
 
 .texto-identificacao-aluno span {
   color:#71839a;
-  font-size:12px;
+  font-size:15px;
+  line-height:1.2;
 }
 
 .separador-identificacao {
@@ -243,19 +246,21 @@ h1,h2,h3,p {
 
 .identificacao-aluno-card input {
   width:100%;
-  height:52px;
-  padding:0 17px;
+  height:54px;
+  padding:0 20px;
   border:1px solid #cbd9e8;
   border-radius:9px;
   outline:none;
   background:#ffffff;
   color:#17304f;
-  font-size:16px;
+  font-size:18px;
+  font-weight:500;
   transition:border-color 0.15s ease,box-shadow 0.15s ease;
 }
 
 .identificacao-aluno-card input::placeholder {
   color:#8b9aad;
+  font-size:15px;
 }
 
 .identificacao-aluno-card input:focus {
@@ -264,51 +269,58 @@ h1,h2,h3,p {
 }
 
 .cards-resumo-inicial {
-  width:min(100%,1050px);
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
+  width: min(100%, 1050px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
 }
 
 .card-resumo-inicial {
-  min-height:96px;
-  padding:14px 17px;
-  display:flex;
-  align-items:center;
-  gap:14px;
-  border:1px solid #dce6f0;
-  border-radius:12px;
-  background:#ffffff;
-  box-shadow:0 3px 12px rgba(35,57,82,0.035);
+  min-height: 120px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid #dce6f0;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(35, 57, 82, 0.05);
+  transition: all .25s ease;
+}
+
+.card-resumo-inicial:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(20,115,230,.10);
 }
 
 .icone-resumo {
-  flex:0 0 43px;
-  width:43px;
-  height:43px;
-  display:grid;
-  place-items:center;
-  border-radius:10px;
-  background:#edf5ff;
-  color:#1473e6;
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #edf5ff;
+  color: #1473e6;
 }
 
 .card-resumo-conteudo {
-  display:flex;
-  flex-direction:column;
-  gap:3px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
 }
-
 .card-resumo-conteudo span {
-  color:#71839a;
-  font-size:12px;
-  font-weight:650;
+    color: #5f738c;
+  font-size: 17px;
+  font-weight: 600;
 }
 
 .card-resumo-conteudo strong {
-  color:#173966;
-  font-size:19px;
-  font-weight:850;
+  color: #173966;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
 }
 
 .aviso-aprendizado {
@@ -419,7 +431,7 @@ h1,h2,h3,p {
 }
 
 .pagina:has(.prova) {
-  min-height:100vh;
+  height:calc(100vh - 36px);
   padding:18px;
   overflow:auto;
   background:radial-gradient( circle at 12% 10%,rgba(85,148,230,0.08),transparent 24% ),linear-gradient( 135deg,#edf3f9 0%,#e7eef6 50%,#edf3f9 100% );
@@ -427,8 +439,8 @@ h1,h2,h3,p {
 
 .cartao.prova {
   width:min(100%,1450px);
-  min-height:calc(100vh - 36px);
-  padding:26px clamp(30px,5vw,64px);
+  height:calc(100vh - 36px);
+ padding:18px clamp(26px,4vw,56px);
   display:flex;
   flex-direction:column;
   overflow:hidden;
@@ -490,7 +502,7 @@ h1,h2,h3,p {
 .prova > .divisor {
   width:100%;
   height:1px;
-  margin:18px 0;
+  margin:10px 0;
   flex-shrink:0;
   background:#dce5ef;
 }
@@ -508,7 +520,7 @@ h1,h2,h3,p {
 .prova .area-enunciado-prova {
   width:100%;
   min-height:auto;
-  padding:10px 16px 12px;
+  padding:8px 12px 8px;
   display:flex;
   align-items:center;
   justify-content:center;

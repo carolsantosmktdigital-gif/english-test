@@ -429,7 +429,7 @@ function TelaResultado({
 
     <p className="status-salvando">
       Aguarde, estamos salvando os resultados de
-      <strong> {nomeAluno}</strong>.
+      <strong> {nomeAluno}</strong> no diário do professor.
     </p>
 
   )}
