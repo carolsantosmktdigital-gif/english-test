@@ -120,7 +120,7 @@ function TelaResultado({
           >
             <Icone
               nome="trophy"
-              size={65}
+              size={50}
             />
           </div>
 
@@ -147,49 +147,7 @@ function TelaResultado({
 
         </header>
 
-         {/* ==================================================
-            STATUS DO SALVAMENTO
-        ================================================== */}
-
-        <section className="status-banco resultado-status-banco">
-
-          {statusSalvamento === "salvando" && (
-
-            <p className="status-salvando">
-
-              Aguarde, estamos salvando os resultados
-              no histórico de{" "}
-
-              <strong>
-                {nomeAluno}
-              </strong>.
-
-            </p>
-
-          )}
-
-          {statusSalvamento === "erro" && (
-
-            <div className="status-erro">
-
-              <strong>
-                Não foi possível salvar o resultado.
-              </strong>
-
-              <button
-                type="button"
-                onClick={onSalvarAvaliacao}
-              >
-                Tentar novamente
-              </button>
-
-            </div>
-
-          )}
-
-        </section>
-
-
+         
         {/* ==================================================
             RESUMO PRINCIPAL
         ================================================== */}
@@ -463,9 +421,41 @@ function TelaResultado({
 
           </button>
 
-        </div>
+          </div>
 
-        <Rodape></Rodape>
+         <section className="status-banco resultado-status-banco">
+
+  {statusSalvamento === "salvando" && (
+
+    <p className="status-salvando">
+      Aguarde, estamos salvando os resultados de
+      <strong> {nomeAluno}</strong>.
+    </p>
+
+  )}
+
+  {statusSalvamento === "erro" && (
+
+    <div className="status-erro">
+
+      <strong>
+        Não foi possível salvar o resultado.
+      </strong>
+
+      <button
+        type="button"
+        onClick={onSalvarAvaliacao}
+      >
+        Tentar novamente
+      </button>
+
+    </div>
+
+  )}
+
+</section>
+
+<Rodape />
 
       </div>
     </main>
