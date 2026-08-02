@@ -1,4 +1,5 @@
 import Icone from "../common/Icone";
+import Rodape from "../rodape/rodape";
 
 function TelaInicial({
   nomeAluno,
@@ -65,9 +66,7 @@ function TelaInicial({
           />
 
           <p className="instrucao-inicial">
-            Essa avaliação é importante para
-            entendermos como está indo o seu
-            aprendizado.
+            Esta avaliação foi desenvolvida para identificar seu nível atual de conhecimento em inglês. Responda às questões com atenção e tranquilidade para que o resultado represente seu verdadeiro desempenho.
           </p>
         </header>
 
@@ -125,10 +124,7 @@ function TelaInicial({
             </div>
 
             <div className="conteudo-resumo">
-              <strong>
-                {totalQuestoes}
-              </strong>
-
+             
               <span>Questões</span>
 
               <small>
@@ -201,7 +197,7 @@ function TelaInicial({
           Iniciar avaliação
         </button>
 
-        <section className="aviso-aprendizado">
+                <section className="aviso-aprendizado">
           <div
             className="icone-aviso"
             aria-hidden="true"
@@ -214,13 +210,11 @@ function TelaInicial({
 
           <div className="texto-aviso">
             <strong>
-              Fique calmo(a), faça com
-              atenção e verifique a
-              resposta antes de seguir.
+              Fique calmo(a), leia cada questão com atenção antes de responder.
             </strong>
 
             <span>
-              Lembre-se: Você é capaz!
+              Responda com calma e escolha a alternativa que considerar correta. O objetivo é identificar seu nível atual de conhecimento.
             </span>
           </div>
 
@@ -239,6 +233,9 @@ function TelaInicial({
             />
           </div>
         </section>
+
+        <Rodape />
+
       </div>
     </main>
   );
