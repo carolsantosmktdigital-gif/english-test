@@ -125,11 +125,7 @@ function TelaRevisao({
 
           <div className="revisao-info-superior">
 
-            <span className="revisao-numero-questao">
-              Questão {questao.id}
-            </span>
-
-            <span className="revisao-status-incorreta">
+           <span className="revisao-status-incorreta">
               <Icone
                 nome="xCircle"
                 size={19}
@@ -279,7 +275,7 @@ function TelaRevisao({
                 onClick={onErroAnterior}
                 disabled={primeiraQuestao}
               >
-                ← Questão anterior
+                ← Anterior
               </button>
 
             </div>
@@ -307,6 +303,8 @@ function TelaRevisao({
           </div>
 
         </section>
+
+        <Rodape></Rodape>
 
       </div>
     </main>

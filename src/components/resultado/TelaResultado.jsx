@@ -83,12 +83,12 @@ function TelaResultado({
         >
           <Icone
             nome="plant"
-            size={54}
+            size={45}
           />
 
           <Icone
             nome="books"
-            size={86}
+            size={84}
           />
         </div>
 
@@ -98,14 +98,15 @@ function TelaResultado({
         >
           <Icone
             nome="star"
-            size={45}
+            size={60}
           />
 
           <Icone
             nome="star"
-            size={29}
+            size={35}
           />
         </div>
+        
 
         {/* ==================================================
             CABEÇALHO
@@ -119,32 +120,75 @@ function TelaResultado({
           >
             <Icone
               nome="trophy"
-              size={58}
+              size={65}
             />
           </div>
 
           <h1>
-            Resultado da Avaliação
+            RESULTADO DA AVALIAÇÃO
           </h1>
 
-          <p className="resultado-subtitulo">
-            English Test - Avaliação de Inglês
-          </p>
+        <p className="resultado-subtitulo">
+  English Test • Teacher Lohran Santos
+</p>
 
           <div className="resultado-aluno">
 
             <Icone
               nome="user"
-              size={21}
+              size={40}
             />
 
             <strong>
-              Aluno: {nomeAluno}
+              {nomeAluno}
             </strong>
 
           </div>
 
         </header>
+
+         {/* ==================================================
+            STATUS DO SALVAMENTO
+        ================================================== */}
+
+        <section className="status-banco resultado-status-banco">
+
+          {statusSalvamento === "salvando" && (
+
+            <p className="status-salvando">
+
+              Aguarde, estamos salvando os resultados
+              no histórico de{" "}
+
+              <strong>
+                {nomeAluno}
+              </strong>.
+
+            </p>
+
+          )}
+
+          {statusSalvamento === "erro" && (
+
+            <div className="status-erro">
+
+              <strong>
+                Não foi possível salvar o resultado.
+              </strong>
+
+              <button
+                type="button"
+                onClick={onSalvarAvaliacao}
+              >
+                Tentar novamente
+              </button>
+
+            </div>
+
+          )}
+
+        </section>
+
 
         {/* ==================================================
             RESUMO PRINCIPAL
@@ -194,7 +238,7 @@ function TelaResultado({
 
               <Icone
                 nome="checkCircle"
-                size={38}
+                size={45}
               />
 
               <strong>
@@ -211,7 +255,7 @@ function TelaResultado({
 
               <Icone
                 nome="xCircle"
-                size={38}
+                size={45}
               />
 
               <strong>
@@ -238,7 +282,7 @@ function TelaResultado({
 
                 <Icone
                   nome="chart"
-                  size={28}
+                  size={38}
                 />
 
               </span>
@@ -314,7 +358,7 @@ function TelaResultado({
 
               <Icone
                 nome="star"
-                size={30}
+                size={25}
               />
 
             </div>
@@ -341,14 +385,14 @@ function TelaResultado({
 
               <h2>
                 {erros > 0
-                  ? "Revise as questões que você errou"
+                  ? "Revisar para aprender "
                   : "Excelente resultado!"}
               </h2>
 
               <p>
                 {erros > 0
-                  ? "Errar faz parte do processo de aprendizagem. Vamos revisar juntos as questões incorretas para entender os erros e evoluir na próxima avaliação?"
-                  : "Uau! Você acertou todas as questões desta avaliação."}
+                  ? "Vamos revisar as questões incorretas para entendermos e fortalecer o seu apreondizado?"
+                  : ""}
               </p>
 
             </div>
@@ -363,10 +407,10 @@ function TelaResultado({
 
                 <Icone
                   nome="book"
-                  size={19}
+                  size={25}
                 />
 
-                Revisar questões incorretas
+                Revisar agora
 
               </button>
 
@@ -376,48 +420,7 @@ function TelaResultado({
 
         </section>
 
-        {/* ==================================================
-            STATUS DO SALVAMENTO
-        ================================================== */}
-
-        <section className="status-banco resultado-status-banco">
-
-          {statusSalvamento === "salvando" && (
-
-            <p className="status-salvando">
-
-              Aguarde, estamos salvando os resultados
-              no histórico de{" "}
-
-              <strong>
-                {nomeAluno}
-              </strong>.
-
-            </p>
-
-          )}
-
-          {statusSalvamento === "erro" && (
-
-            <div className="status-erro">
-
-              <strong>
-                Não foi possível salvar o resultado.
-              </strong>
-
-              <button
-                type="button"
-                onClick={onSalvarAvaliacao}
-              >
-                Tentar novamente
-              </button>
-
-            </div>
-
-          )}
-
-        </section>
-
+       
         {/* ==================================================
             AÇÕES
         ================================================== */}
@@ -453,14 +456,16 @@ function TelaResultado({
 
             <Icone
               nome="refresh"
-              size={20}
+              size={25}
             />
 
-            Refazer avaliação
+           Nova avaliação
 
           </button>
 
         </div>
+
+        <Rodape></Rodape>
 
       </div>
     </main>

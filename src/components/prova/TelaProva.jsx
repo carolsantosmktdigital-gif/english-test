@@ -19,29 +19,52 @@ function TelaProva({
     <main className="pagina">
       <div className="cartao prova">
 
-        {/* ============================================
+        {/* ==================================================
             CABEÇALHO
-        ============================================ */}
+        ================================================== */}
 
         <header className="topo-prova">
-          <div>
+
+          <div className="informacoes-aluno">
+
             <p className="identificacao">
-              ENGLISH TEST
+              ENGLISH TEST – Teacher Lohran Santos
             </p>
 
-            <h2>{nomeAluno}</h2>
+            <h2>
+              👤 {nomeAluno}
+            </h2>
+
           </div>
 
           <div className="contador-questao">
             Questão {questaoAtual + 1} de {questoes.length}
           </div>
+
         </header>
 
-        <div className="divisor" />
+        {/* ==================================================
+            BARRA DE PROGRESSO
+        ================================================== */}
 
-        {/* ============================================
+        <section className="barra-progresso">
+
+          <div className="barra">
+
+            <div
+              className="barra-preenchida"
+              style={{
+                width: `${((questaoAtual + 1) / questoes.length) * 100}%`,
+              }}
+            />
+
+          </div>
+
+        </section>
+
+        {/* ==================================================
             QUESTÃO
-        ============================================ */}
+        ================================================== */}
 
         <section
           className={
@@ -51,55 +74,49 @@ function TelaProva({
           }
         >
 
-          {/* ============================================
+          {/* ==================================================
               ENUNCIADO
-          ============================================ */}
+          ================================================== */}
 
           <div className="area-enunciado-prova">
+
             <h1 className="enunciado-prova">
               {questao.pergunta}
             </h1>
+
           </div>
 
-          {/* ============================================
-              QUESTÃO COM IMAGEM
-          ============================================ */}
-
           {questao.imagem ? (
+
             <div className="conteudo-prova conteudo-prova-com-imagem">
 
-              {/* ALTERNATIVAS */}
-
               <div className="area-alternativas-prova">
+
                 <div className="alternativas">
+                                    {questao.alternativas.map((alternativa, indice) => (
+                    <button
+                      key={indice}
+                      type="button"
+                      className={
+                        respostas[questaoAtual] === indice
+                          ? "selecionada"
+                          : ""
+                      }
+                      onClick={() => responder(indice)}
+                    >
+                      <span>
+                        {indiceParaLetra(indice)}
+                      </span>
 
-                  {questao.alternativas.map(
-                    (alternativa, indice) => (
-                      <button
-                        key={indice}
-                        type="button"
-                        className={
-                          respostas[questaoAtual] === indice
-                            ? "selecionada"
-                            : ""
-                        }
-                        onClick={() => responder(indice)}
-                      >
-                        <span>
-                          {indiceParaLetra(indice)}
-                        </span>
-
-                        <div className="texto-alternativa">
-                          {alternativa}
-                        </div>
-                      </button>
-                    )
-                  )}
+                      <div className="texto-alternativa">
+                        {alternativa}
+                      </div>
+                    </button>
+                  ))}
 
                 </div>
-              </div>
 
-              {/* IMAGEM */}
+              </div>
 
               <div className="area-imagem-prova">
                 <img
@@ -109,44 +126,42 @@ function TelaProva({
               </div>
 
             </div>
-          ) : (
 
-            /* ============================================
-                QUESTÃO SEM IMAGEM
-            ============================================ */
+          ) : (
 
             <div className="conteudo-prova conteudo-prova-sem-imagem">
 
               <div className="area-alternativas-prova">
+
                 <div className="alternativas">
 
-                  {questao.alternativas.map(
-                    (alternativa, indice) => (
-                      <button
-                        key={indice}
-                        type="button"
-                        className={
-                          respostas[questaoAtual] === indice
-                            ? "selecionada"
-                            : ""
-                        }
-                        onClick={() => responder(indice)}
-                      >
-                        <span>
-                          {indiceParaLetra(indice)}
-                        </span>
+                  {questao.alternativas.map((alternativa, indice) => (
+                    <button
+                      key={indice}
+                      type="button"
+                      className={
+                        respostas[questaoAtual] === indice
+                          ? "selecionada"
+                          : ""
+                      }
+                      onClick={() => responder(indice)}
+                    >
+                      <span>
+                        {indiceParaLetra(indice)}
+                      </span>
 
-                        <div className="texto-alternativa">
-                          {alternativa}
-                        </div>
-                      </button>
-                    )
-                  )}
+                      <div className="texto-alternativa">
+                        {alternativa}
+                      </div>
+                    </button>
+                  ))}
 
                 </div>
+
               </div>
 
             </div>
+
           )}
 
           {/* ============================================
@@ -156,6 +171,7 @@ function TelaProva({
           <div className="navegacao-prova">
 
             <div className="navegacao-esquerda">
+
               {!primeiraQuestao && (
                 <button
                   type="button"
@@ -165,11 +181,13 @@ function TelaProva({
                   ← Questão anterior
                 </button>
               )}
+
             </div>
 
             <div className="navegacao-direita">
 
               {!ultimaQuestao ? (
+
                 <button
                   type="button"
                   className="botao-proxima"
@@ -177,7 +195,9 @@ function TelaProva({
                 >
                   Próxima questão →
                 </button>
+
               ) : (
+
                 <button
                   type="button"
                   className="botao-finalizar"
@@ -185,6 +205,7 @@ function TelaProva({
                 >
                   Finalizar avaliação
                 </button>
+
               )}
 
             </div>
@@ -192,6 +213,8 @@ function TelaProva({
           </div>
 
         </section>
+
+        <Rodape />
 
       </div>
     </main>
