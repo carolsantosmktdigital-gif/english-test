@@ -334,45 +334,42 @@ function TelaResultado({
             </div>
 
           </article>
+{/* REVISÃO */}
 
-          {/* REVISÃO */}
+<article className="resultado-revisao-card">
 
-          <article className="resultado-revisao-card">
+  <div className="resultado-revisao-conteudo">
 
-            <div className="resultado-revisao-conteudo">
+    <h2>
+      {erros > 0
+        ? "Revisar para aprender"
+        : "Excelente resultado!"}
+    </h2>
 
-              <h2>
-                {erros > 0
-                  ? "Revisar para aprender "
-                  : "Excelente resultado!"}
-              </h2>
+    <p>
+      {erros > 0
+        ? "Vamos revisar as questões incorretas para entendermos e fortalecer o seu aprendizado."
+        : ""}
+    </p>
 
-              <p>
-                {erros > 0
-                  ? "Vamos revisar as questões incorretas para entendermos e fortalecer o seu apreondizado?"
-                  : ""}
-              </p>
+  </div>
 
-            </div>
+  {erros > 0 && (
+    <button
+      type="button"
+      className="resultado-link-revisao"
+      onClick={onIniciarRevisao}
+    >
+      <Icone
+        nome="book"
+        size={22}
+      />
 
-            {erros > 0 && (
+      Revisar minhas respostas
+    </button>
+  )}
 
-              
-  <button> className="resultado-link-revisao"
-  onClick={onIniciarRevisao}
-
-
-  <Icone
-    nome="book"
-    size={22}
-  />
-
-  Revisar minhas respostas
-
-</button>
-            )}
-
-          </article>
+</article>
 
         </section>
 
