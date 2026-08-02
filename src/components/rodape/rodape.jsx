@@ -7,7 +7,7 @@ function Rodape() {
         {" • "}
         Versão 1.0
         {" • "}
-        © 2026 Teacher Lohran Santos
+        © 2026
       </span>
     </footer>
   );
