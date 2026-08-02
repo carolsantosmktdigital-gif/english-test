@@ -1,4 +1,5 @@
 import { indiceParaLetra } from "../../utils/indiceParaLetra";
+import Rodape from "../rodape/rodape";
 
 function TelaProva({
   nomeAluno,

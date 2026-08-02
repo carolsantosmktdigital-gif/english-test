@@ -1,5 +1,6 @@
 import { indiceParaLetra } from "../../utils/indiceParaLetra";
 import Icone from "../common/Icone";
+import Rodape from "../rodape/rodape";
 
 function TelaRevisao({
   nomeAluno,
