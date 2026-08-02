@@ -357,21 +357,19 @@ function TelaResultado({
 
             {erros > 0 && (
 
-              <button
-                type="button"
-                className="resultado-botao-revisar"
-                onClick={onIniciarRevisao}
-              >
+              
+  <button> className="resultado-link-revisao"
+  onClick={onIniciarRevisao}
 
-                <Icone
-                  nome="book"
-                  size={25}
-                />
 
-                Clique aqui para revisar as questões incorretas agora.
+  <Icone
+    nome="book"
+    size={22}
+  />
 
-              </button>
+  Revisar minhas respostas
 
+</button>
             )}
 
           </article>
